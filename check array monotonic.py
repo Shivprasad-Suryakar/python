@@ -1,0 +1,21 @@
+def is_monotonic(arr):
+    increasing = decreasing = True
+
+    for i in range(1, len(arr)):
+        if arr[i] > arr[i - 1]:
+            decreasing = False 
+        elif arr[i] < arr[i - 1]:
+            increasing = False
+
+            return increasing or decreasing
+        
+        # Test the function
+        arr1 = [1,2,2,3]     # Monotomic (non-decreasing)
+        arr2 = [3,2,1]       # Monotomic (non-increasing)
+        arr3 = [1,3,2,4]      # Non monotonic
+
+        print ("arr1 is monotomic:", is_monotonic(arr1))
+        print ("arr2 is monotomic:", is_monotonic(arr2))
+        print ("arr3 is monotomic:", is_monotonic(arr3))
+
+# NO GIVE ANSWERS
